@@ -2,7 +2,7 @@
 
 <div dir="rtl">
 
-## 📌 نظرة عامة
+##نظرة عامة
 
 نموذج تعلم آلي احترافي لتصنيف المراجعات والتعليقات إلى:
 - ✅ **إيجابي** (Positive)
@@ -36,7 +36,7 @@ sentiment_analysis_project/
 
 ---
 
-## ⚡ Quick Start
+##  Quick Start
 
 ### 1. Install dependencies
 ```bash
@@ -94,7 +94,7 @@ GET http://localhost:5000/stats
 
 ---
 
-## 🧠 Technical Stack
+##  Technical Stack
 
 | Component | Technology |
 |-----------|-----------|
